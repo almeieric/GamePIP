@@ -5,3 +5,4 @@ nele possui funções como
 -mutar o background
 -deixar a tela no tamanho que voce quiser e na proporção que voce quiser
 -tem como integrar com o playnite
+-para instalar o plugin basta colocar as dll na pasta de plugins do playnite dentro do appdata 
