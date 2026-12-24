@@ -1,0 +1,6 @@
+Id: GamePiP_PlaynitePlugin
+Name: GamePiP Launcher
+Author: Eric (GamePiP)
+Version: 1.0.0
+Module: GamePiPPlaynitePlugin.dll
+Type: GenericPlugin
